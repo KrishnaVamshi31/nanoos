@@ -1,0 +1,6 @@
+# This kernel is built with a RISC-V cross toolchain under Linux/WSL.
+# Force LF everywhere so a clone on Windows cannot hand the assembler
+# or the linker scripts CRLF line endings.
+* text=auto eol=lf
+*.jpg binary
+*.png binary
